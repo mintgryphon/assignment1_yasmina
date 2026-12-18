@@ -1,0 +1,47 @@
+[
+  {
+    "id": "movie-001",
+    "title": "Project Hail Mary",
+    "genre": "Sci-Fi",
+    "year": 2026,
+    "rating": 8.5,
+    "createdAt": "2026-12-19T00:00:00.000Z",
+    "updatedAt": "2026-12-19T00:00:00.000Z"
+  },
+  {
+    "id": "movie-002",
+    "title": "The Odyssey",
+    "genre": "Adventure",
+    "year": 2026,
+    "rating": 8.3,
+    "createdAt": "2026-12-19T00:00:00.000Z",
+    "updatedAt": "2026-12-19T00:00:00.000Z"
+  },
+  {
+    "id": "movie-003",
+    "title": "Spider-Man: Brand New Day",
+    "genre": "Action",
+    "year": 2026,
+    "rating": 7.8,
+    "createdAt": "2026-12-19T00:00:00.000Z",
+    "updatedAt": "2026-12-19T00:00:00.000Z"
+  },
+  {
+    "id": "movie-004",
+    "title": "Good Luck, Have Fun, Don't Die",
+    "genre": "Sci-Fi",
+    "year": 2026,
+    "rating": 7.1,
+    "createdAt": "2026-12-19T00:00:00.000Z",
+    "updatedAt": "2026-12-19T00:00:00.000Z"
+  },
+  {
+    "id": "movie-005",
+    "title": "Peaky Blinders: The Immortal Man",
+    "genre": "Crime",
+    "year": 2026,
+    "rating": 7.2,
+    "createdAt": "2026-12-19T00:00:00.000Z",
+    "updatedAt": "2026-12-19T00:00:00.000Z"
+  }
+]
