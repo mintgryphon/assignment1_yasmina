@@ -1,0 +1,13 @@
+{
+  "name": "assignment1-roziyeva",
+  "version": "1.0.0",
+  "description": "Pure Node.js REST API for Movies (Assignment 1)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
