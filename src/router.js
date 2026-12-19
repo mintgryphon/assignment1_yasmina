@@ -11,7 +11,20 @@ const {
 const { sendJson } = require("./utils");
 
 async function router(req, res) {
-    const url = new URL(req.url, "http://localhost");
+    let url;
+
+    try {
+        url = new URL(req.url, "http://localhost");
+    } catch {
+        sendJson(res, 400, {
+            error: {
+                status: 400,
+                message: "Invalid request URL"
+            }
+        });
+
+        return;
+    }
 
     const pathname = url.pathname.replace(/\/+$/, "") || "/";
     const parts = pathname.split("/").filter(Boolean);
