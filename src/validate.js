@@ -2,7 +2,7 @@
 function validateMovie(data, isPartial = false) {
     const errors = [];
 
-    const requiredFields = ["title", "genre", "year", "rating"];
+    const requiredFields = ["title", "genre"];
 
     if (!isPartial) {
         for (const field of requiredFields) {
