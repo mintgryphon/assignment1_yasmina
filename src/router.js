@@ -1,5 +1,5 @@
-
 const {
+    getApiInfo,
     getAllMovies,
     getMovieById,
     createMovie,
@@ -10,12 +10,27 @@ const {
 
 const { sendJson } = require("./utils");
 
-
 async function router(req, res) {
     const url = new URL(req.url, "http://localhost");
 
     const pathname = url.pathname.replace(/\/+$/, "") || "/";
     const parts = pathname.split("/").filter(Boolean);
+
+    if (parts.length === 0) {
+        if (req.method === "GET") {
+            await getApiInfo(req, res);
+            return;
+        }
+
+        res.setHeader("Allow", "GET");
+        sendJson(res, 405, {
+            error: {
+                status: 405,
+                message: "Method not allowed"
+            }
+        });
+        return;
+    }
 
     if (
         parts.length === 2 &&
@@ -32,6 +47,7 @@ async function router(req, res) {
             return;
         }
 
+        res.setHeader("Allow", "GET, POST");
         sendJson(res, 405, {
             error: {
                 status: 405,
@@ -68,6 +84,7 @@ async function router(req, res) {
             return;
         }
 
+        res.setHeader("Allow", "GET, PUT, PATCH, DELETE");
         sendJson(res, 405, {
             error: {
                 status: 405,
@@ -84,7 +101,6 @@ async function router(req, res) {
         }
     });
 }
-
 
 module.exports = {
     router

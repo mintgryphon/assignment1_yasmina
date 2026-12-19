@@ -10,8 +10,10 @@ async function getAllMovies(req, res, url) {
     let filteredMovies = movies;
 
     if (genre !== null) {
+        const targetGenre = genre.trim().toLowerCase();
         filteredMovies = movies.filter(movie =>
-            movie.genre.toLowerCase() === genre.toLowerCase()
+            typeof movie.genre === "string" &&
+            movie.genre.toLowerCase() === targetGenre
         );
     }
 
@@ -209,11 +211,31 @@ async function deleteMovie(req, res, id) {
     res.end();
 }
 
+async function getApiInfo(req, res) {
+    sendJson(res, 200, {
+        fullName: "Розиева Ясмина Сеитжановна",
+        group: "SE-2533",
+        variant: 2,
+        resource: "movies",
+        endpoints: [
+            "GET /",
+            "GET /api/movies",
+            "GET /api/movies?genre=<value>",
+            "GET /api/movies/:id",
+            "POST /api/movies",
+            "PUT /api/movies/:id",
+            "PATCH /api/movies/:id",
+            "DELETE /api/movies/:id"
+        ]
+    });
+}
+
 module.exports = {
     getAllMovies,
     getMovieById,
     createMovie,
     replaceMovie,
     updateMovie,
-    deleteMovie
+    deleteMovie,
+    getApiInfo
 };
