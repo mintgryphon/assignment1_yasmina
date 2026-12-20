@@ -19,12 +19,12 @@
   },
   {
     "id": "movie-003",
-    "title": "Spider-Man: Brand New Day",
-    "genre": "Action",
-    "year": 2026,
-    "rating": 7.8,
+    "title": "Spider Man",
+    "genre": "action",
+    "year": 2002,
+    "rating": 9.2,
     "createdAt": "2026-12-19T00:00:00.000Z",
-    "updatedAt": "2026-12-19T00:00:00.000Z"
+    "updatedAt": "2026-12-19T14:29:34.796Z"
   },
   {
     "id": "movie-004",
@@ -37,11 +37,20 @@
   },
   {
     "id": "movie-005",
-    "title": "Peaky Blinders: The Immortal Man",
-    "genre": "Crime",
+    "title": "FNAF",
+    "genre": "Adventure",
     "year": 2026,
-    "rating": 7.2,
+    "rating": 8.0,
     "createdAt": "2026-12-19T00:00:00.000Z",
     "updatedAt": "2026-12-19T00:00:00.000Z"
+  },
+  {
+    "id": "d282f529-a3ad-4127-b482-04eba4309f99",
+    "title": "Avatar",
+    "genre": "Sci-Fi",
+    "year": 2009,
+    "rating": 7.9,
+    "createdAt": "2026-12-19T16:42:04.767Z",
+    "updatedAt": "2026-12-19T16:42:04.767Z"
   }
 ]
